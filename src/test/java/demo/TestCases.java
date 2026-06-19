@@ -93,7 +93,7 @@ public class TestCases {
         System.out.println("Step 6: Chosse what would you like to be called");
         wrap.click(By.xpath("//div[@role='option']//span[text()='Choose']"));
         wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@role='option']//span[text()='Ms']")));
-        wrap.click(By.xpath("//div[@role='option']//span[text()='Ms']"));
+        wrap.click(By.xpath("//div[@role='option']//span[text()='Mr']"));
         Thread.sleep(2000);
 
         // Select Date for seven days ago
